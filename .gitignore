@@ -1,0 +1,12 @@
+# build output
+bin/
+obj/
+
+# user data
+*.user
+*.suo
+.vs/
+
+# plugin runtime files
+GpTuner.settings.json.user
+*.log

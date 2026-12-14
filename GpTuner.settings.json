@@ -1,0 +1,218 @@
+{
+  "Name": "GpTuner",
+  "Version": "3.0",
+  "Enabled": true,
+  "Tables": [
+    {
+      "WeaponKey": "cb",
+      "MotionId": 107,
+      "Frames": 115,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 46,
+      "VanillaEnd": 88,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 123,
+      "Frames": 183,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 95,
+      "VanillaEnd": 143,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 124,
+      "Frames": 136,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 70,
+      "VanillaEnd": 109,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 125,
+      "Frames": 186,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 87,
+      "VanillaEnd": 144,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 126,
+      "Frames": 186,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 87,
+      "VanillaEnd": 144,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 130,
+      "Frames": 65,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 11,
+      "VanillaEnd": 50,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 161,
+      "Frames": 45,
+      "OpenIdx": 0,
+      "CloseIdx": 1,
+      "VanillaStart": 0,
+      "VanillaEnd": 15,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 162,
+      "Frames": 46,
+      "OpenIdx": 0,
+      "CloseIdx": 1,
+      "VanillaStart": 0,
+      "VanillaEnd": 36,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 180,
+      "Frames": 109,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 38,
+      "VanillaEnd": 77,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 250,
+      "Frames": 115,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 46,
+      "VanillaEnd": 88,
+      "HasWindow": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 340,
+      "Frames": 193,
+      "OpenIdx": 1,
+      "CloseIdx": 2,
+      "VanillaStart": 10,
+      "VanillaEnd": 26,
+      "HasWindow": true
+    }
+  ],
+  "Windows": [
+    {
+      "WeaponKey": "cb",
+      "MotionId": 107,
+      "Name": "GUARD_RELATED_107",
+      "DefaultName": "GUARD_RELATED_107",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 123,
+      "Name": "AXE_ATTACK_123",
+      "DefaultName": "AXE_ATTACK_123",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 124,
+      "Name": "AXE_ATTACK_124",
+      "DefaultName": "AXE_ATTACK_124",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 125,
+      "Name": "AXE_ATTACK_125",
+      "DefaultName": "AXE_ATTACK_125",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 126,
+      "Name": "AXE_ATTACK_126",
+      "DefaultName": "AXE_ATTACK_126",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 130,
+      "Name": "GUARD_COUNTER_130",
+      "DefaultName": "GUARD_COUNTER_130",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 161,
+      "Name": "MORPH_161",
+      "DefaultName": "MORPH_161",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 162,
+      "Name": "GUARD_TO_AXE_SLASH",
+      "DefaultName": "GUARD_TO_AXE_SLASH",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 180,
+      "Name": "ATTACK_180",
+      "DefaultName": "ATTACK_180",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 250,
+      "Name": "ATTACK_250",
+      "DefaultName": "ATTACK_250",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    },
+    {
+      "WeaponKey": "cb",
+      "MotionId": 340,
+      "Name": "ATTACK_340",
+      "DefaultName": "ATTACK_340",
+      "StartShift": 0,
+      "EndShift": 0,
+      "Enabled": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>GpTuner</AssemblyName>
+    <RootNamespace>GpTuner</RootNamespace>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Core 3.1.0 matches the master sources the plugin was written against.
+         ImGui 1.90.2.3 is the version used by the in-repo examples (Core depends on 1.90.2). -->
+    <PackageReference Include="SharpPluginLoader.Core" Version="3.1.0" />
+    <PackageReference Include="SharpPluginLoader.ImGui" Version="1.90.2.3" />
+    <PackageReference Include="SharpPluginLoader.InternalCallGenerator" Version="1.1.2" />
+  </ItemGroup>
+
+</Project>
